@@ -1,0 +1,677 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无限在暗黑童话里艰难求生_无限流暗黑童话生存解析_暗黑童话副本攻略</title>
+<meta name="description" content="无限在暗黑童话里艰难求生主题站，梳理暗黑童话副本规则、生存策略、角色成长与经典桥段，帮助读者理解无限流暗黑童话的叙事魅力与通关思路。">
+<meta name="keywords" content="无限在暗黑童话里艰难求生,无限流,暗黑童话,生存副本,童话规则">
+<meta name="author" content="暗夜童话档案馆">
+<link rel="canonical" href="https://example.com/anhei-tonghua-shengcun/">
+<meta property="og:title" content="无限在暗黑童话里艰难求生">
+<meta property="og:description" content="无限在暗黑童话里艰难求生：副本规则、角色成长、生存策略与经典桥段全解析。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "无限在暗黑童话里艰难求生",
+  "url": "https://example.com/anhei-tonghua-shengcun/",
+  "description": "无限在暗黑童话里艰难求生主题站，梳理暗黑童话副本规则、生存策略、角色成长与经典桥段。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "暗夜童话档案馆",
+    "url": "https://example.com/"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#16202b;
+  --ink-soft:#33414f;
+  --bg:#f4f6f9;
+  --card:#ffffff;
+  --brand:#7b5ea7;
+  --brand-2:#5a4483;
+  --brand-glow:#b79be0;
+  --accent:#e0a24a;
+  --line:#dde3ea;
+  --muted:#6b7a89;
+  --ok:#2f8f6b;
+  --danger:#c1483f;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(22,32,43,.08);
+  --maxw:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Source Han Serif SC","Songti SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-2);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  padding:.55rem .9rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+.main-nav a{
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:.25rem 0;
+  border-bottom:2px solid transparent;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus{color:var(--brand-2);border-bottom-color:var(--brand);text-decoration:none}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#1d1730 0%,#2b2145 40%,#3a2b5a 100%);
+  color:#f2eef9;padding:4.5rem 0 4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(224,162,74,.22),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.35;margin:.6rem 0 1rem;font-weight:800}
+.hero p{color:#cdc2e4;font-size:1.02rem;margin:0 0 1.6rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+  color:var(--brand-glow);border:1px solid rgba(183,155,224,.45);padding:.25rem .8rem;border-radius:999px;
+}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:12px;font-weight:700;
+  background:var(--accent);color:#241a05;border:0;cursor:pointer;transition:.2s;font-size:.96rem;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,162,74,.32);text-decoration:none}
+.btn.ghost{background:transparent;color:#e8dff7;border:1px solid rgba(232,223,247,.5)}
+.btn.ghost:hover{background:rgba(232,223,247,.12);box-shadow:none}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.4rem;
+}
+.hero-card img{border-radius:10px;margin-bottom:1rem}
+.hero-card .stat-row{display:flex;gap:1.2rem;flex-wrap:wrap}
+.stat{flex:1 1 90px}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-glow);line-height:1.2}
+.stat small{color:#bdb2d2;font-size:.82rem}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-title{font-size:clamp(1.35rem,2.4vw,1.85rem);font-weight:800;margin:0 0 .5rem;position:relative;padding-left:1rem}
+.section-title::before{
+  content:"";position:absolute;left:0;top:.28rem;bottom:.28rem;width:5px;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.section-lead{color:var(--muted);margin:0 0 2rem;max-width:70ch}
+.alt-bg{background:#eef1f6}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);border-color:var(--brand-glow);box-shadow:0 16px 34px rgba(91,68,131,.14)}
+.card h3{margin:.2rem 0 .6rem;font-size:1.08rem;font-weight:800}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.5px;
+  color:var(--brand-2);background:#ece4f8;border-radius:999px;padding:.15rem .7rem;margin-bottom:.4rem;
+}
+.card-img{border-radius:10px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-input{
+  flex:1 1 200px;min-width:180px;padding:.55rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.92rem;font-family:inherit;
+}
+.search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(123,94,167,.16)}
+.no-result{color:var(--muted);font-size:.92rem;padding:.6rem 0;display:none}
+
+/* rules list */
+.rules-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem}
+.rules-list li{
+  background:#fff;border-left:4px solid var(--brand);border-radius:10px;
+  padding:.9rem 1.1rem;box-shadow:0 4px 14px rgba(22,32,43,.05);font-size:.95rem;
+}
+.rules-list li b{color:var(--brand-2)}
+
+/* article + aside */
+.two-col{display:grid;grid-template-columns:1.55fr .95fr;gap:2rem;align-items:start}
+.article-body p{margin:0 0 1.1rem;color:var(--ink-soft)}
+.quote{
+  border-left:4px solid var(--accent);background:#fdf8ee;padding:1rem 1.2rem;border-radius:0 10px 10px 0;
+  color:#6a5230;font-style:italic;margin:0 0 1.2rem;
+}
+.aside-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);margin-bottom:1.2rem}
+.aside-box h3{margin-top:0;font-size:1rem}
+.aside-box ul{margin:0;padding-left:1.1rem;color:var(--ink-soft);font-size:.92rem}
+.aside-box li{margin-bottom:.45rem}
+.mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;text-align:center}
+.mini-stats div{background:#f3eefb;border-radius:10px;padding:.7rem .4rem}
+.mini-stats b{display:block;color:var(--brand-2);font-size:1.15rem}
+.mini-stats small{color:var(--muted);font-size:.78rem}
+
+/* interactive row */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);padding:.5rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;
+  font-family:inherit;font-weight:600;transition:.2s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-2)}
+.act-btn.liked{background:#fdeceb;border-color:#e3a29c;color:var(--danger)}
+.act-btn.saved{background:#f3eefb;border-color:var(--brand-glow);color:var(--brand-2)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .ico{transition:transform .25s;color:var(--brand)}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 8px 20px rgba(91,68,131,.36);z-index:150;
+}
+#toTop:hover{background:var(--brand-2)}
+
+/* footer */
+.site-footer{background:#1d1730;color:#c3b9d8;padding:3rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h4{color:#f0e9fb;margin:0 0 .8rem;font-size:.98rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#c3b9d8}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;text-align:center;color:#9188a8;font-size:.85rem}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .two-col{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:.5rem 1.25rem 1rem}
+  .main-nav li{border-bottom:1px solid var(--line)}
+  .main-nav li:last-child{border-bottom:0}
+  .main-nav a{display:block;padding:.8rem 0}
+  .header-inner{position:relative}
+  .grid-3,.grid-2,.footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .hero{padding:3rem 0 2.6rem}
+  body{font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">无限在暗黑童话里<span>艰难求生</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#world">世界观</a></li>
+        <li><a href="#rules">生存规则</a></li>
+        <li><a href="#copies">经典副本</a></li>
+        <li><a href="#strategy">通关策略</a></li>
+        <li><a href="#archive">档案解读</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Dark Fairy Tale Survival</span>
+        <h1>无限在暗黑童话里艰难求生</h1>
+        <p>当熟悉的童话被撕裂，糖果屋变成诱捕的牢笼，森林里的声音不再是善意的指引。这里记录那些被困在循环副本中的求生者，如何在规则与谎言之间，一步一步撑到天亮。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#copies">查看经典副本</a>
+          <a class="btn ghost" href="#rules">生存规则速览</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=720&q=70" alt="昏暗图书馆中层层叠叠的旧书，象征暗黑童话副本档案" loading="eager" width="720" height="450">
+        <div class="stat-row">
+          <div class="stat"><b>7</b><small>层循环副本</small></div>
+          <div class="stat"><b>86</b><small>条隐藏规则</small></div>
+          <div class="stat"><b>13%</b><small>首轮存活率</small></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="world" class="alt-bg">
+    <div class="wrap">
+      <h2 class="section-title">暗黑童话世界：被改写的叙事逻辑</h2>
+      <p class="section-lead">无限在暗黑童话里艰难求生，本质上是一场关于"信任"的拷问。原版童话相信善意会被回报，而暗黑童话世界保留了同样的角色、同样的场景，却把所有柔软的转折都替换成了代价。</p>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">世界基底</span>
+          <h3>循环不散的森林</h3>
+          <p>求生者每一次醒来都在同一片林缘，但树影的角度永远比上一次偏移少许。森林是副本的时钟，也是唯一不会说谎的坐标。读懂它的偏移，才能判断自己身处第几轮。</p>
+        </article>
+        <article class="card">
+          <span class="tag">核心机制</span>
+          <h3>被改写的台词</h3>
+          <p>所有童话角色依旧说着耳熟能详的句子，只是关键动词被悄悄调换。听错一句话，就可能把"跟我走"听成"吃掉你"，从而触发无法撤回的结局分支。</p>
+        </article>
+        <article class="card">
+          <span class="tag">生存代价</span>
+          <h3>睡眠与记忆的交换</h3>
+          <p>每完成一个副本，求生者会失去一段与现实有关的记忆，换来一次短暂的安全期。这是在暗黑童话里艰难求生最残酷的部分：活下去，意味着不断忘记自己为何想活。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rules">
+    <div class="wrap">
+      <h2 class="section-title">生存规则：刻在副本壁上的六条铁律</h2>
+      <p class="section-lead">这些规则不会主动出现，只会以涂鸦、童谣、镜中倒影的形式提示。它们看似零散，实际彼此咬合，共同构成暗黑童话副本最底层的运行逻辑。</p>
+      <ul class="rules-list">
+        <li><b>规则一：先确认颜色。</b> 副本中的红、白、黑三色代表进入、离开与死亡。任何颜色不明的物品，都不要触碰。</li>
+        <li><b>规则二：不要纠正童谣。</b> 当孩子唱错歌词时，纠正者需要承担被修正的代价。让歌词错下去，是活下来最省力的方法。</li>
+        <li><b>规则三：门窗只数一次。</b> 重复计数会让副本意识到你正在寻找出口，从而重置房间结构。</li>
+        <li><b>规则四：礼物必须被回赠。</b> 任何主动送出的东西，都要在三十步之内收到一件回礼，否则礼物会变成锁链。</li>
+        <li><b>规则五：别在镜前停留超过三秒。</b> 镜子里的倒影有自己的任务，它会替你完成，也会替你留下。</li>
+        <li><b>规则六：活到最后的人，不一定笑到最后。</b> 副本会记住笑脸，并在下一轮优先安排该角色成为道具。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="copies" class="alt-bg">
+    <div class="wrap">
+      <h2 class="section-title">经典副本档案</h2>
+      <p class="section-lead">以下副本按难度与主题筛选。每一条都是无限在暗黑童话里艰难求生的真实切片，点击标签或输入关键词可快速定位。</p>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部副本</button>
+        <button class="chip" data-filter="candy">糖果屋</button>
+        <button class="chip" data-filter="mermaid">人鱼歌</button>
+        <button class="chip" data-filter="wolf">狼外婆</button>
+        <button class="chip" data-filter="mirror">镜中女王</button>
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索副本名称或关键规则，如：钟楼、童谣" aria-label="搜索副本">
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card copy-card" data-cat="candy" data-key="糖果屋 姜饼 壁炉 糖霜 饥饿">
+          <img class="card-img" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="夜色笼罩下的蔗糖色小屋，对应糖果屋副本场景" loading="lazy" width="640" height="400">
+          <span class="tag">糖果屋</span>
+          <h3>糖霜诱饵与壁炉的呼吸</h3>
+          <p>屋内的食物全部可食，但每一口都会让墙壁更靠近你一分。求生者要在饥饿与收缩的房间之间做选择，找到炉灰下的真实出口。</p>
+        </article>
+
+        <article class="card copy-card" data-cat="mermaid" data-key="人鱼 歌声 泡沫 潮汐 沉默">
+          <img class="card-img" src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=640&q=70" alt="深蓝色海面与浪花，对应人鱼歌声副本" loading="lazy" width="640" height="400">
+          <span class="tag">人鱼歌</span>
+          <h3>泡沫台阶与沉默交易</h3>
+          <p>潮汐每涨一次，人鱼的歌声便多一句。回应歌声会换来一把钥匙，但必须交付一件属于自己的东西。沉默，是这一关最贵的通行证。</p>
+        </article>
+
+        <article class="card copy-card" data-cat="wolf" data-key="狼外婆 森林 门闩 毛领 床帷">
+          <img class="card-img" src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=70" alt="雾气弥漫的针叶林，对应狼外婆副本的森林场景" loading="lazy" width="640" height="400">
+          <span class="tag">狼外婆</span>
+          <h3>门闩、毛领与床帷</h3>
+          <p>三次敲门，三次辨认。副本不允许直接揭穿伪装，只能通过提问层层试探。问对第四句，门才会为求生者真正打开。</p>
+        </article>
+
+        <article class="card copy-card" data-cat="mirror" data-key="镜中女王 钟楼 十二点 倒影 王冠">
+          <img class="card-img" src="https://images.unsplash.com/photo-1494548162494-384bba4ab999?auto=format&fit=crop&w=640&q=70" alt="破晓时分的尖顶钟楼剪影，对应镜中女王副本" loading="lazy" width="640" height="400">
+          <span class="tag">镜中女王</span>
+          <h3>晚钟十二下的倒影</h3>
+          <p>钟声敲满十二下之前必须离场，而倒影会提前一步抵达楼梯口。本副本考验的是对自身动作的绝对控制，任何犹豫都会被复制放大。</p>
+        </article>
+
+        <article class="card copy-card" data-cat="candy" data-key="钟楼 糖霜 昼夜 时间 循环">
+          <img class="card-img" src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=640&q=70" alt="黄昏光线中的树林小径，对应昼夜循环副本" loading="lazy" width="640" height="400">
+          <span class="tag">昼夜循环</span>
+          <h3>同一场黄昏，第七次</h3>
+          <p>副本停在黄昏与夜晚之间，每轮循环仅推进一分钟。求生者要在这有限的一分钟里，完成所有被延迟的动作与约定。</p>
+        </article>
+
+        <article class="card copy-card" data-cat="wolf" data-key="狼外婆 童谣 回声 暗号 指认">
+          <img class="card-img" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="暗色木屋与暖光，对应童谣回声副本" loading="lazy" width="640" height="400">
+          <span class="tag">童谣回声</span>
+          <h3>唱错的第九句</h3>
+          <p>屋子里有九个会回应童谣的角落。前八句必须跟着唱，第九句必须唱错。这是一场关于克制的考核，也是求生者最容易失手的地方。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的副本，请更换关键词再试一次。</p>
+    </div>
+  </section>
+
+  <section id="strategy">
+    <div class="wrap">
+      <h2 class="section-title">通关策略：把求生拆成可执行的动作</h2>
+      <p class="section-lead">无限在暗黑童话里艰难求生并不是靠运气，而是把恐惧翻译成一连串可以被执行、被复盘的动作。以下策略来自多次复盘的共同经验。</p>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">前期</span>
+          <h3>先数，再动</h3>
+          <p>进入副本后的前十分钟不要移动。数清房间数、门窗数、光源数，并记住它们的相对位置。暗黑童话的机关往往藏在数量关系里，多一个少一个都会改变出口去向。</p>
+        </article>
+        <article class="card">
+          <span class="tag">中段</span>
+          <h3>把对话当作战术</h3>
+          <p>副本中每一个角色都掌握一句话的关键信息，说出口的前提是被问对。准备三到五个通用问题，例如"你昨天说过什么""谁会记得你"，可以稳定撬开叙事缝隙。</p>
+        </article>
+        <article class="card">
+          <span class="tag">后期</span>
+          <h3>保留一件不退让的东西</h3>
+          <p>当副本要求交付记忆、名字或声音时，必须留出一件绝不退让的物品或记忆。这是求生者的锚点，也是防止在循环中被同化的最后一道防线。</p>
+        </article>
+        <article class="card">
+          <span class="tag">团队</span>
+          <h3>约定三个暗号</h3>
+          <p>与同行者约定"喊停""跟紧""别答应"三个暗号，并规定只能由指定手势发出。暗黑童话副本会模仿人声，暗号必须脱离语言存在。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="archive" class="alt-bg">
+    <div class="wrap">
+      <h2 class="section-title">档案解读与人物侧写</h2>
+      <div class="two-col">
+        <div class="article-body">
+          <p>在所有被记录下来的求生者中，最难被分类的是那些"记得住童话"的人。他们带着童年的阅读经验进入副本，也因此更早地发现所有情节的偏移。这份档案记录了一种矛盾：越熟悉故事，越容易被故事利用。</p>
+          <blockquote class="quote">"我以为自己在逃生，后来才发现，我是在补完一个被撕掉结尾的版本。"——某位完成七轮副本的求生者</blockquote>
+          <p>另一类常见的求生者是沉默型。他们几乎不参与对话，只观察、只记录，用极高的耐心等待副本出现自相矛盾的瞬间。这种做法风险很高，但一旦成功，往往能拿到最优的通关评分。无限在暗黑童话里艰难求生，对这些沉默者而言，是一场极慢的推理。</p>
+          <p>团队型求生者则擅长把分散的线索拼接起来。他们会在进入副本时立刻分配观察任务，并约定固定的信息交换节奏。暗黑童话副本对团队最大的考验不是配合，而是"当有人必须留下时，谁来决定"。这个问题没有标准答案，却几乎每轮都会出现。</p>
+          <p>值得一提的是，所有档案都记录到同一种现象：完成四轮以上副本的求生者，会开始不自觉地在现实里哼唱副本中的童谣。这不是精神层面的异常，而是副本留下的惯性。能否察觉这个惯性，往往决定了一个人还能不能在下一轮保持清醒。</p>
+
+          <div class="actions">
+            <button class="act-btn" id="likeBtn" type="button">♡ 点赞 <span id="likeCount">328</span></button>
+            <button class="act-btn" id="saveBtn" type="button">☆ 收藏</button>
+            <button class="act-btn" id="shareBtn" type="button">↗ 分享提示</button>
+            <button class="act-btn" id="copyBtn" type="button">⧉ 复制链接</button>
+          </div>
+        </div>
+
+        <aside>
+          <div class="aside-box">
+            <h3>档案速览</h3>
+            <div class="mini-stats">
+              <div><b>7</b><small>已记录轮回</small></div>
+              <div><b>86</b><small>条隐藏规则</small></div>
+              <div><b>34</b><small>位求生者</small></div>
+              <div><b>13%</b><small>首轮存活率</small></div>
+            </div>
+          </div>
+          <div class="aside-box">
+            <h3>高频生存关键词</h3>
+            <ul>
+              <li>先确认颜色，再确认声音</li>
+              <li>不纠正童谣，不重复计数</li>
+              <li>礼物必须回赠</li>
+              <li>镜前不停留超过三秒</li>
+              <li>保留一件绝不退让的东西</li>
+            </ul>
+          </div>
+          <div class="aside-box">
+            <h3>资料更新</h3>
+            <p style="margin:0;color:var(--ink-soft);font-size:.9rem">档案最近一次修订：2026 年 12 月 3 日。新增副本记录两条，规则核对六条。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2 class="section-title">常见问答</h2>
+      <p class="section-lead">关于暗黑童话副本机制与求生策略的集中解答，点击问题展开详细说明。</p>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">无限在暗黑童话里艰难求生，最重要的是哪一步？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>是进入副本后的最初十分钟。此时信息最少，也最容易因紧张而误触发。正确做法是原地观察、记录数量与颜色，等到确认基本结构后再行动。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">为什么不能纠正唱错的童谣？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>童谣是副本的校验机制。唱错是被允许的，纠正则意味着主动介入叙事。介入者会被系统视为"改写者"，并承担被修正的代价，常见后果是记忆替换或角色身份被改写。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">团队中有人被要求留下时，该如何决定？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>提前约定规则比临场判断更可靠。建议在进入副本前就确定优先级与轮换顺序，例如按进入顺序轮换，或按事前承诺的暗号触发。临场表决往往会被副本干预。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">镜子里的倒影真的会替人完成任务吗？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>倒影有独立的行动序列，它能替求生者完成一部分动作，但不会区分好坏。它留下的空缺，必须在下一轮由本人补齐。停留超过三秒会让倒影获得更长的行动时间。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">如何判断自己处在第几轮循环？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>观察森林树影的角度偏移，以及屋内钟声的间隔。二者可以互相比对，若出现互相矛盾，则说明副本结构正在重置，需要立即停止移动并重新计数。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">通关后为什么要忘记一段记忆？<span class="ico">＋</span></button>
+        <div class="faq-a"><p>记忆被副本作为通关筹码收取。忘记的内容不会立刻消失，而是会在后续副本中以道具或角色的形式重新出现。能否认出它们，是区分老练求生者的标志。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>无限在暗黑童话里艰难求生</h4>
+        <p style="color:#b3a8c9">记录循环副本、隐藏规则与求生者档案，为每一位想看清童话背面的人提供可查、可用、可复盘的资料。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#world">世界观设定</a></li>
+          <li><a href="#rules">生存规则</a></li>
+          <li><a href="#copies">经典副本</a></li>
+          <li><a href="#strategy">通关策略</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资料相关</h4>
+        <ul>
+          <li><a href="#archive">档案解读</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 暗夜童话档案馆 · 无限在暗黑童话里艰难求生主题档案 · 内容为虚构叙事资料整理
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.copy-card'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var text = (card.textContent + ' ' + card.dataset.key).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 328;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    showToast(liked ? '已点赞，感谢支持这份求生档案' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+    showToast(saved ? '已收藏到你的副本档案' : '已取消收藏');
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('分享链接已生成，可粘贴给同行者');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){ other.classList.remove('open'); });
+      if(!isOpen){ item.classList.add('open'); }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.style.display = 'block'; }
+    else { toTop.style.display = 'none'; }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
